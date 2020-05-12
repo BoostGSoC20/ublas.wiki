@@ -6,7 +6,6 @@
 * [Project Description](https://github.com/BoostGSoC20/ublas/wiki/Project-Description)
 
 ### Ashar's wiki
-  * [Home](https://github.com/BoostGSoC20/ublas/wiki/Ashar's-Home)
   * [Project Proposal](https://github.com/BoostGSoC19/ublas/wiki/Ashar's-Proposal)
   * [Milestones and Tasks](https://github.com/BoostGSoC19/ublas/wiki/Project-Description#ashars-task)
 * Implementation
