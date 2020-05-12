@@ -36,8 +36,6 @@ Each of the above compilers will be running in 3 standards:
 
 All these will run in parallel and hence should not take much time. If you want to purge any compiler from this list or add one, please let me know.
 
----
-
 ## Other Enhancements
 
 ### Clang Format
@@ -49,7 +47,11 @@ Code style is a very important tool for an open-source project as it makes the s
 I also wish to add an auto PR bot which will create a Pull Request in the Boost.uBLAS repository with the fixed code style, and in case of a Pull request that does not confer to the style, the bot will create a PR to the PR's author's branch with the fix, this way new contributors even without installing clang-format can propose correctly formatted code.
 
 ### Clang Tidy
-A static analysis tool is a great option when it comes to checking quality of code. I also plan to add a new action within the CI that runs [clang-tidy](https://clang.llvm.org/extra/clang-tidy/checks/llvm-namespace-comment.html) checks as per `BOOST` standards. This way we can catch all the semantic issues easily.
+A static analysis tool is a great option when it comes to checking the quality of code. I also plan to add a new action within the CI that runs [clang-tidy](https://clang.llvm.org/extra/clang-tidy/checks/llvm-namespace-comment.html) checks as per `BOOST` standards. This way we can catch all the semantic issues easily.
 
 #### Clang Tidy check on PR
 This check comes in very useful with PR and it quickly lets us know that standard of the PR. When a PR will be proposed, clang-tidy will comment in PR the clang-tidy generated report which can be checked by the reviewer.
+
+## Status of work
+
+You can track the progress of all the above-mentioned feature at [this project kanban board](https://github.com/BoostGSoC20/ublas/projects)
