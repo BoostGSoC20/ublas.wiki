@@ -7,7 +7,7 @@
 
 ### Ashar's wiki
   * [Project Proposal](https://github.com/BoostGSoC19/ublas/wiki/Ashar's-Proposal)
-  * [Milestones and Tasks](https://github.com/BoostGSoC19/ublas/wiki/Project-Description#ashars-task)
+  * [Milestones and Tasks](https://github.com/BoostGSoC20/ublas/wiki/Project-Description#milestones-and-tasks)
 * Implementation
   * cpp20
     * [Commit History](https://github.com/BoostGSoC20/ublas/commits/cpp20)
