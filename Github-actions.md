@@ -47,10 +47,12 @@ Code style is a very important tool for an open-source project as it makes the s
 I also wish to add an auto PR bot which will create a Pull Request in the Boost.uBLAS repository with the fixed code style, and in case of a Pull request that does not confer to the style, the bot will create a PR to the PR's author's branch with the fix, this way new contributors even without installing clang-format can propose correctly formatted code.
 
 ### Clang Tidy
-A static analysis tool is a great option when it comes to checking the quality of code. I also plan to add a new action within the CI that runs [clang-tidy](https://clang.llvm.org/extra/clang-tidy/checks/llvm-namespace-comment.html) checks as per `BOOST` standards. This way we can catch all the semantic issues easily.
 
-#### Clang Tidy check on PR
-This check comes in very useful with PR and it quickly lets us know that standard of the PR. When a PR will be proposed, clang-tidy will comment in PR the clang-tidy generated report which can be checked by the reviewer.
+[Clang Tidy](https://clang.llvm.org/extra/clang-tidy/checks/llvm-namespace-comment.html) is a great static analysis tool for checking the quality of the code and to check if a code follows some standards like BOOST Standards.
+
+This issue talks about adding to Github Actions CI clang-tidy checker. After this, the CI will report the clang-tidy results in a PR and in push events. 
+
+This will vastly ease up the review process in PR as the reviewer only have to care the logical correctness of the code instead of the standard conference with standards.
 
 ## Status of work
 
