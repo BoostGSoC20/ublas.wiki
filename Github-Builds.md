@@ -59,6 +59,13 @@ Generally, the complete test suit with all **CI configuration will complete in u
 - Using `ccache` to Cache the compiler intermediate builds.
 - Opting more reliable way to set up openCL on CI quickly.
 
+## Third-party actions related issues
+We use Github actions that can easily automate our task of settings up some things. They are by other developers, in some cases because of some changes to Github Actions the CI may start to fail, all such issues are reported here:
+
+- https://github.com/ilammy/msvc-dev-cmd/issues/8
+
+
 ## UPDATE (1-June-2020)
 
 I have disabled all OpenCL tests, this speeds the build process and now CI is very reliable.
+
