@@ -5,34 +5,34 @@ The current Boost.uBLAS CI service did not cover many compilers nor different OS
 
 #### Linux: GCC
 
-  * 7.3.0 (Lowest supported for old devices)
-  * 8.1.0 (For newer devices debian default)
-  * 9.1.0 (Ubuntu 20.04 LTS default GCC version)
-  * 10.1 (For C++20 and Arch Linux default GCC version)
+  * 7.x.x (Lowest supported for old devices)
+  * 8.x.x (For newer devices debian default)
+  * 9.x.x (Ubuntu 20.04 LTS default GCC version)
+  * 10.x.x (For C++20 and Arch Linux default GCC version)
 
 #### Linux: clang
 
-  * 6.0.0 (Lowest supported for old devices)
-  * 8.0.1 (debian newer)
-  * 9.0.1 (ubuntu default)
-  * 10.0.0 (Arch linux default)
+  * 6.0.x (Lowest supported for old devices)
+  * 8.x.x (debian newer)
+  * 9.x.x (ubuntu default)
+  * 10.x.x (Arch linux default)
 
 #### Windows: MSVC
 
-  * 19.14 (Lowest supported MSVC as of now)
-  * 19.24 (Latest MSVC as of today)
+  * 19.16 (Lowest supported MSVC as of now)
+  * 19.25 (Latest MSVC as of today)
 
 #### Apple: Xcode
 
-  * macOS 10.15 XCode toolchain
-  * *macOS 10.14 (Github actions do not provide this image yet but in future could be added)*
+  * macOS 10.15 XCode toolchain 11.4 (Clang Darwin 11.0)
+
 
 #### C++ Standards
 Each of the above compilers will be running in 3 standards:
 
   * C++11 (Legacy)
   * C++17 (with Tensor Support)
-  * C++20 (if and only if compiler supports concepts)
+  * C++20/2a/latest (if and only if compiler supports concepts)
 
 All these will run in parallel and hence should not take much time. If you want to purge any compiler from this list or add one, please let me know.
 
