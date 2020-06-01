@@ -16,4 +16,5 @@
     * [Commit History](https://github.com/BoostGSoC20/ublas/commits/features/tidy)
     * [Diff Comparison](https://github.com/boostorg/ublas/compare/develop...BoostGSoC20:features/tidy)
 * Documentation
-  * [New CI Github Actions](https://github.com/BoostGSoC20/ublas/wiki/Github-actions)
+  * [New CI Github Actions Goals](https://github.com/BoostGSoC20/ublas/wiki/Github-actions)
+  * [Github Actions Builds](https://github.com/BoostGSoC20/ublas/wiki/Github-Builds)
