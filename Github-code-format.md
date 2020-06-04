@@ -17,5 +17,7 @@ When I added the CI workflow for the Code format check, the code was not correct
 
 **NOTE: CI will fail if code is not correctly formatted, both for Push and PR**
 
-As soon as the failure is reported for wrong code formatting, the CI opens a pull request for the branch in which the code format check had failed. The PR has the fix for code formatting, and it is assigned and requested for review from the actor whose push or pull request has failed the code-formatting. You can check the PR [here](https://github.com/BoostGSoC20/ublas/pull/7)
+~As soon as the failure is reported for wrong code formatting, the CI opens a pull request for the branch in which the code format check had failed. The PR has the fix for code formatting, and it is assigned and requested for review from the actor whose push or pull request has failed the code-formatting. You can check the PR [here](https://github.com/BoostGSoC20/ublas/pull/7)~
+
+User needs to manually correct the code formatting. Auto PR feature has been commented out as per the request of my mentor.
 
