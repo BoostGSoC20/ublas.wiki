@@ -23,7 +23,7 @@
 |      Linux GCC 8 C++11       |     ✔     |       ❌        |   ❌    |   ❌    |   ✔   |    ❌     |
 |      Linux GCC 9 C++11       |     ✔     |       ❌        |   ❌    |   ❌    |   ✔   |    ❌     |
 |      Linux GCC 10 C++11      |     ✔     |       ❌        |   ❌    |   ❌    |   ✔   |    ❌     |
-|      Linux GCC 7 C++17       |     ✔     |       ✔        |   ✔    |   ✔    |   ✔   |    Disabled     |
+|      Linux GCC 7 C++17       |     ✔     |       ✔        |   ✔    |   ✔    |   ✔   |    ✔     |
 |      Linux GCC 8 C++17       |     ✔     |       ✔        |   ✔    |   ❌    |   ✔   |    ❌     |
 |      Linux GCC 9 C++17       |     ✔     |       ✔        |   ✔    |   ❌    |   ✔   |    ❌     |
 |      Linux GCC 10 C++17      |     ✔     |       ✔        |   ✔    |   ❌    |   ✔   |❌     |
