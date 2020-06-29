@@ -38,6 +38,20 @@
 Disabled: Testing has been explicitly disabled due to instability.
 
 
+## Compile Flags and Build Information
+
+|         OS         |    Toolchain    |                  Compiler Flags                   |
+| :----------------: | :-------------: | :-----------------------------------------------: |
+| Linux Ubuntu 20.04 |       GCC       |                       `-O0`                       |
+| Linux Ubuntu 20.04 |      Clang      |                       `-O3`                       |
+|     Windows 10     |      MSVC       |                 No Special Flags                  |
+|   MacOS Catalina   |      Clang      |                 No Special Flags                  |
+|    UB Sanitizer    |  GCC and Clang  |            `"-g -fsanitize=undefined"`            |
+|    TH Sanitizer    |  GCC and Clang  |           `"-g -fsanitize=thread -O2"`            |
+|   ADD Sanitizer    |  GCC and Clang  | `"-g -fsanitize=address -fno-omit-frame-pointer"` |
+|     Clang Tidy     |  Clang-Tidy-10  |         [Configuration File](.clang-tidy)         |
+|    Clang Format    | Clang-Format-10 |        [Configuration File](.clang-format)        |
+
 ## Conclusion
 
 - In C++11 **CI will not build** `Tensor Examples`, `Tensor Tests`.
@@ -56,14 +70,8 @@ Generally, the complete test suit with all **CI configuration will complete in u
 
 ## Scope of Improvements
 
-- Using `ccache` to Cache the compiler intermediate builds.
-- Opting more reliable way to set up openCL on CI quickly.
-
-## Third-party actions related issues
-We use Github actions that can easily automate our task of settings up some things. They are by other developers, in some cases because of some changes to Github Actions the CI may start to fail, all such issues are reported here:
-
-- https://github.com/ilammy/msvc-dev-cmd/issues/8
-
+- Using `cache` to Cache the compiler intermediate builds.
+- ~Opting more reliable way to set up openCL on CI quickly.~ Cem is likely to replace openCL with openMP.
 
 ## UPDATE (1-June-2020)
 
