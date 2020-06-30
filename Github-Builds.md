@@ -23,9 +23,9 @@
 |      Linux GCC 8 C++11       |     ✔     |       ❌        |   ❌    |   ❌    |   ✔   |    ❌     |
 |      Linux GCC 9 C++11       |     ✔     |       ❌        |   ❌    |   ❌    |   ✔   |    ❌     |
 |      Linux GCC 10 C++11      |     ✔     |       ❌        |   ❌    |   ❌    |   ✔   |    ❌     |
-|      Linux GCC 7 C++17       |     ✔     |       ✔        |   ✔    |   ✔    |   ✔   |    ✔     |
+|      Linux GCC 7 C++17       |     ✔     |       ✔        |   ✔    |   Disabled    |   ✔   |   ❌      |
 |      Linux GCC 8 C++17       |     ✔     |       ✔        |   ✔    |   ❌    |   ✔   |    ❌     |
-|      Linux GCC 9 C++17       |     ✔     |       ✔        |   ✔    |   ❌    |   ✔   |    ❌     |
+|      Linux GCC 9 C++17       |     ✔     |       ✔        |   ✔    |   ❌    |   ✔   |     ✔    |
 |      Linux GCC 10 C++17      |     ✔     |       ✔        |   ✔    |   ❌    |   ✔   |❌     |
 |      Linux GCC 10 C++2a      |     ✔     |       ✔        |   ✔    |   ❌    |   ✔   |    ❌     |
 
@@ -33,7 +33,6 @@
 
 ❌ : Not testing 
 
-??? : Testing but not stabilized. Sometimes fails unexpectedly.
 
 Disabled: Testing has been explicitly disabled due to instability.
 
@@ -51,6 +50,7 @@ Disabled: Testing has been explicitly disabled due to instability.
 |   ADD Sanitizer    |  GCC and Clang  | `"-g -fsanitize=address -fno-omit-frame-pointer"` |
 |     Clang Tidy     |  Clang-Tidy-10  |         [Configuration File](.clang-tidy)         |
 |    Clang Format    | Clang-Format-10 |        [Configuration File](.clang-format)        |
+|      Codecov       |  gcov 9.3.0     |         No Branch Coverage & only tensor module   | 
 
 ## Conclusion
 
