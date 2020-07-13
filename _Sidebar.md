@@ -24,3 +24,9 @@
   * [Code format Check](https://github.com/BoostGSoC20/ublas/wiki/Github-code-format)
   * [Clang-tidy Review](https://github.com/BoostGSoC20/ublas/wiki/Github-clang-tidy-review)
   * [Sanitizer Checks](https://github.com/BoostGSoC20/ublas/wiki/Github-sanitizer-checks)
+* Pull Requests
+  * Phase 1
+      * [Enhance Test Matrix for Boost.Tensor](https://github.com/boostorg/ublas/pull/89)
+      * [Disable branch coverage](https://github.com/boostorg/ublas/pull/91)
+  * Phase 2
+      * [Clang tidy issue fixes](https://github.com/boostorg/ublas/pull/92)
