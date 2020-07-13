@@ -12,12 +12,15 @@
   * cpp20
     * [Commit History](https://github.com/BoostGSoC20/ublas/commits/cpp20)
     * [Diff Comparison](https://github.com/boostorg/ublas/compare/develop...BoostGSoC20:cpp20)
-  * features/tidy
-    * [Commit History](https://github.com/BoostGSoC20/ublas/commits/features/tidy)
-    * [Diff Comparison](https://github.com/boostorg/ublas/compare/develop...BoostGSoC20:features/tidy)
   * github-actions
     * [Commit History](https://github.com/BoostGSoC20/ublas/commits/github-actions)
     * [Diff Comparison](https://github.com/boostorg/ublas/compare/develop..BoostGSoC20:github-actions)
+  * features/tidy
+    * [Commit History](https://github.com/BoostGSoC20/ublas/commits/features/tidy)
+    * [Diff Comparison](https://github.com/boostorg/ublas/compare/develop...BoostGSoC20:features/tidy)
+  * features/format
+    * [Commit History](https://github.com/BoostGSoC20/ublas/commits/features/format)
+    * [Diff Comparison](https://github.com/boostorg/ublas/compare/develop...BoostGSoC20:features/format)
 * Documentation
   * [Github Actions Goals](https://github.com/BoostGSoC20/ublas/wiki/Github-actions)
   * [Github Actions Builds](https://github.com/BoostGSoC20/ublas/wiki/Github-Builds)
