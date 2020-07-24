@@ -9,11 +9,11 @@ The following codes are only affected by code formatting:
      include/numeric/ublas/tensor/*.hpp (any hpp inside tensor directory)
      include/numeric/ublas/tensor/*/*.hpp (any subdirectory inside tensor with hpp extension)
 
-If you want to cover more areas with code formatting, please add the location to that directory in the file named `check_format.yml` inside of the `.github/workflows` directory.
+If you want to cover more areas with code formatting, please add the location to that directory in the file named `code_format.yml` inside of the `.github/workflows` directory.
 
 ## In Action
 
-When I added the CI workflow for the Code format check, the code was not correctly formatted to any one single style. The CI checked it and found that the code format was not well, so it failed. You can check the failure [here](https://github.com/BoostGSoC20/ublas/runs/730180932?check_suite_focus=true)
+When any push event occurs to the repository the code will be automatically formatted to match the style as specified in configuration files. Any force pushes the repository with the flag `--force-with-lease`. This forced will fail if there was a commit after the current commit. This makes sure that code formating push does overwrite any codes. The CI will fail when it fails to push, but this failure can only occur if a new commit/push was made which in turn will trigger the CI again and it will pass eventually. 
 
-**NOTE: CI will fail if code is not correctly formatted, both for Push and PR**
+**NOTE: This does not formats code from PR automatically when it's merged. The code will be formatted.**
 
