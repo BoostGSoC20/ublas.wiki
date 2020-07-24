@@ -24,7 +24,7 @@
 * Documentation
   * [Github Actions Goals](https://github.com/BoostGSoC20/ublas/wiki/Github-actions)
   * [Github Actions Builds](https://github.com/BoostGSoC20/ublas/wiki/Github-Builds)
-  * [Code format Check](https://github.com/BoostGSoC20/ublas/wiki/Github-code-format)
+  * [Auto Code format](https://github.com/BoostGSoC20/ublas/wiki/Github-code-format)
   * [Clang-tidy Review](https://github.com/BoostGSoC20/ublas/wiki/Github-clang-tidy-review)
   * [Sanitizer Checks](https://github.com/BoostGSoC20/ublas/wiki/Github-sanitizer-checks)
 * Pull Requests
@@ -33,3 +33,7 @@
       * [No Branch coverage](https://github.com/boostorg/ublas/pull/91)
   * Phase 2
       * [Clang tidy fixes](https://github.com/boostorg/ublas/pull/92)
+      * [Auto-clang format](https://github.com/boostorg/ublas/pull/93)
+      * [Add Cmake support](https://github.com/boostorg/ublas/pull/94)
+
+
