@@ -27,6 +27,7 @@
   * [Auto Code format](https://github.com/BoostGSoC20/ublas/wiki/Github-code-format)
   * [Clang-tidy Review](https://github.com/BoostGSoC20/ublas/wiki/Github-clang-tidy-review)
   * [Sanitizer Checks](https://github.com/BoostGSoC20/ublas/wiki/Github-sanitizer-checks)
+  * [CMake Support](https://github.com/BoostGSoC20/ublas/wiki/ublas-cmake-support)
 * Pull Requests
   * Phase 1
       * [New Test Matrix](https://github.com/boostorg/ublas/pull/89)
