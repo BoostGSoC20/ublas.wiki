@@ -21,6 +21,9 @@
   * features/format
     * [Commit History](https://github.com/BoostGSoC20/ublas/commits/features/format)
     * [Diff Comparison](https://github.com/boostorg/ublas/compare/develop...BoostGSoC20:features/format)
+  * features/cmake
+    * [Commit History](https://github.com/BoostGSoC20/ublas/commits/features/cmake)
+    * [Diff Comparison](https://github.com/boostorg/ublas/compare/develop...BoostGSoC20:features/cmake)
 * Documentation
   * [Github Actions Goals](https://github.com/BoostGSoC20/ublas/wiki/Github-actions)
   * [Github Actions Builds](https://github.com/BoostGSoC20/ublas/wiki/Github-Builds)
