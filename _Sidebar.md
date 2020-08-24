@@ -38,7 +38,7 @@
   * Phase 2
       * [Clang tidy fixes](https://github.com/boostorg/ublas/pull/92)
       * [Auto-clang format](https://github.com/boostorg/ublas/pull/93)
-      * [Add Cmake support](https://github.com/boostorg/ublas/pull/94)
+      * [Cmake Support](https://github.com/boostorg/ublas/pull/94)
   * Phase 3
       * [Discussion on #90](https://github.com/boostorg/ublas/pull/90)
       * [Review on #90](https://github.com/boostorg/ublas/pull/90)  
