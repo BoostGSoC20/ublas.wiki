@@ -1,5 +1,5 @@
 ### Proposal
-The initial GSoC19 proposal from Boost.uBLAS is to add Boost.YAP expression templates to the library. It also included some work on the domain such as Einstein Notation and Policy for Execution device. For more information about the Project have a look at my proposal [here](https://summerofcode.withgoogle.com/serve/6628262790299648/)
+The initial GSoC20 proposal from Boost.uBLAS is to improve CI and stability and new types to the library. For more information about the Project have a look at my proposal [here](https://github.com/BoostGSoC20/ublas/wiki/Ashar's-Proposal)
 
 
 ### Mentor
@@ -17,4 +17,4 @@ We have 3 milestones each for one of the phases of GSoC. Detailed description fo
 
 
 ### Future Work
-We plan to work in the tensor extension even after GSoC19 as the work we are doing is heavy and we have many ideas that could improve uBLAS Tensors. These ideas were not covered in the Proposal we made because we had to make sure that we write an achievable proposal.
+I plan to work in the tensor extension even after GSoC20 as the work we are doing is heavy and we have many ideas that could improve uBLAS Tensors. These ideas were not covered in the Proposal we made because we had to make sure that we write an achievable proposal.
