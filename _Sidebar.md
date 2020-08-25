@@ -40,7 +40,14 @@
       * [Auto-clang format](https://github.com/boostorg/ublas/pull/93)
       * [Cmake Support](https://github.com/boostorg/ublas/pull/94)
   * Phase 3
+      * [No CI for docs](https://github.com/boostorg/ublas/pull/102)
+      * [No auto-review for outside PR](https://github.com/boostorg/ublas/pull/98)
+      * [No openCL test on appveyor](https://github.com/boostorg/ublas/pull/104)
       * [Discussion on #90](https://github.com/boostorg/ublas/pull/90)
       * [Review on #90](https://github.com/boostorg/ublas/pull/90)  
+* Future Work
+  * [Add Memory Sanitizer](https://github.com/BoostGSoC20/ublas/wiki/Memory-Sanitizer)
+  * [Improve Amit's work](https://github.com/BoostGSoC20/ublas/wiki/Improve-Amit-Work)
+  * [Finalize experimental types](https://github.com/BoostGSoC20/ublas/wiki/Finalize-experimental-types)
 
 
