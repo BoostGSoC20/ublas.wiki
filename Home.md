@@ -6,12 +6,6 @@ I [coder3101](https://github.com/coder3101) am working on uBLAS for C++20-ificat
 
 This Wiki contains a summary of all of our work including but not limited to discussions, problems, solutions, and implementations. Please check the quick references on left for more information about our work. 
 
-| Student | Project                                                     | Link to sub-wiki            |
-| :-----: | ----------------------------------------------------------- | ------------------------ |
-|  Ashar  | Stabilizing, Improving and C++20-ification of uBLAS | [**HOMEPAGE**](https://github.com/BoostGSoC19/tensor/wiki/Ashar's-Home) |
-
-
-
 Please feel free to leave your comments and ideas here.
 
 
